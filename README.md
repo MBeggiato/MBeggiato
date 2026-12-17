@@ -1,21 +1,21 @@
 <!-- GENERATED:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=9c8c7e95">
-  <img alt="Marcel Beggiato — full stack developer, self-hoster, Germany" src="assets/header-light.svg?v=9c8c7e95">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=1ec0a517">
+  <img alt="Marcel Beggiato — full stack developer, self-hoster, Germany" src="assets/header-light.svg?v=1ec0a517">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=9c8c7e95">
-  <img alt="At a glance: 25 repositories, 24 stars earned, 307 contributions, 11 followers" src="assets/stats-light.svg?v=9c8c7e95">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=1ec0a517">
+  <img alt="At a glance: 25 repositories, 24 stars earned, 307 contributions, 11 followers" src="assets/stats-light.svg?v=1ec0a517">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=9c8c7e95">
-  <img alt="Most used languages across my public repositories" src="assets/languages-light.svg?v=9c8c7e95">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=1ec0a517">
+  <img alt="Most used languages across my public repositories" src="assets/languages-light.svg?v=1ec0a517">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=9c8c7e95">
-  <img alt="Contribution graph: 307 contributions in the last year" src="assets/contributions-light.svg?v=9c8c7e95">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=1ec0a517">
+  <img alt="Contribution graph: 307 contributions in the last year" src="assets/contributions-light.svg?v=1ec0a517">
 </picture>
 <!-- GENERATED:END -->
 
